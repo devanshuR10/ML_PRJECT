@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2_Score,MAE_Reduction_%,RMSE_Reduction_%
+Persistence Baseline,3.9147,5.9484,0.9529,0.0,0.0
+Random Forest,2.9138,4.8034,0.9693,25.57,19.25
+XGBoost,2.9752,5.0383,0.9662,24.0,15.3
